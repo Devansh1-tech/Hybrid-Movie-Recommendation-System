@@ -1,0 +1,137 @@
+# ==================================================
+# Python
+# ==================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# ==================================================
+# Virtual Environment
+# ==================================================
+venv/
+.venv/
+env/
+ENV/
+
+# ==================================================
+# Environment Variables
+# ==================================================
+.env
+.env.*
+!.env.example
+
+# ==================================================
+# Logs
+# ==================================================
+*.log
+logs/
+
+# ==================================================
+# Jupyter
+# ==================================================
+.ipynb_checkpoints/
+
+# ==================================================
+# IDE
+# ==================================================
+.vscode/
+.idea/
+.history/
+
+# ==================================================
+# React / Vite
+# ==================================================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+node_modules/
+dist/
+.vite/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==================================================
+# Testing
+# ==================================================
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# ==================================================
+# Cache
+# ==================================================
+.cache/
+*.cache
+
+# ==================================================
+# HuggingFace / W&B
+# ==================================================
+.huggingface/
+.wandb/
+
+# ==================================================
+# Temporary Files
+# ==================================================
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# ==================================================
+# Databases
+# ==================================================
+*.db
+*.sqlite3
+
+# ==================================================
+# OS Files
+# ==================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==================================================
+# Saved Models (Downloaded Automatically)
+# ==================================================
+saved_models/*.pkl
+saved_models/*.joblib
+
+# Generated reports
+saved_models/evaluation_report.json
+saved_models/hybrid_metrics.csv
+
+# Keep folder
+!saved_models/.gitkeep
+
+# ==================================================
+# Raw Dataset (Downloaded Automatically)
+# ==================================================
+data/raw/**
+
+# Keep folder structure
+!data/raw/
+!data/raw/.gitkeep
+
+# ==================================================
+# Generated Processed Data (Optional)
+# Ignore only if regenerated from notebooks
+# ==================================================
+# data/processed/**
+
+# Keep folder structure
+# !data/processed/
+# !data/processed/.gitkeep
