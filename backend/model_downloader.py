@@ -18,7 +18,7 @@ def ensure_models_exist():
         path = Path(filepath)
 
         if path.exists():
-            print(f"✓ {path.name} already exists")
+            print(f"[OK] {path.name} already exists")
             continue
 
         print(f"\nDownloading {path.name}...")
@@ -34,6 +34,6 @@ def ensure_models_exist():
         if not path.exists():
             raise RuntimeError(f"Failed to download {path.name}")
 
-        print(f"✓ Downloaded {path.name}")
+        print(f"[OK] Downloaded {path.name}")
 
     print("\nAll model files are ready.")
